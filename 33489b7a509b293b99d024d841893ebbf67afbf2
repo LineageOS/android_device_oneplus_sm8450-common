@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e7dd02c4_ad683020",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 19979
+      },
+      "writtenOn": "2026-12-21T22:35:46Z",
+      "side": 1,
+      "message": "Commit message should match all the others https://review.lineageos.org/q/Icf8e10cd21c4eef9a66af624971ffe9c4d39d992",
+      "revId": "33489b7a509b293b99d024d841893ebbf67afbf2",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}

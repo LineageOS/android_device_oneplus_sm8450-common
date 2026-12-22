@@ -34,6 +34,24 @@
       "parentUuid": "e7dd02c4_ad683020",
       "revId": "33489b7a509b293b99d024d841893ebbf67afbf2",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6c5564f8_cf1762ac",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 19979
+      },
+      "writtenOn": "2026-12-22T12:03:26Z",
+      "side": 1,
+      "message": "Not strict but, good practice.",
+      "parentUuid": "cf21638b_61d75ca4",
+      "revId": "33489b7a509b293b99d024d841893ebbf67afbf2",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }

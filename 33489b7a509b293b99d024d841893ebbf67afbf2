@@ -16,6 +16,24 @@
       "message": "Commit message should match all the others https://review.lineageos.org/q/Icf8e10cd21c4eef9a66af624971ffe9c4d39d992",
       "revId": "33489b7a509b293b99d024d841893ebbf67afbf2",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cf21638b_61d75ca4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 38138
+      },
+      "writtenOn": "2026-12-22T07:49:03Z",
+      "side": 1,
+      "message": "Is this an exacly strict rule? I saw a lot of the times when people added/removed rationale from picked commits, thus I added a small rationale why is it being added now, and not like original commit date, in 2023\nOn kernel before 5.10.276 it just panics on unplug, and, well, someone backported uvc changes so now it us not",
+      "parentUuid": "e7dd02c4_ad683020",
+      "revId": "33489b7a509b293b99d024d841893ebbf67afbf2",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }

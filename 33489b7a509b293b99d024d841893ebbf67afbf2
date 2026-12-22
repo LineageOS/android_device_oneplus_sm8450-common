@@ -52,6 +52,24 @@
       "parentUuid": "cf21638b_61d75ca4",
       "revId": "33489b7a509b293b99d024d841893ebbf67afbf2",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e71f0521_bcb6b6d3",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 38138
+      },
+      "writtenOn": "2026-12-22T13:13:58Z",
+      "side": 1,
+      "message": "In this case, I\u0027d prefer to keep my additional rationale since it does not remove anything from original commit and only clarifies (to whoever who might wanna pick it on sm8450) that it needs 5.10.267, if you don\u0027t mind that ofc",
+      "parentUuid": "6c5564f8_cf1762ac",
+      "revId": "33489b7a509b293b99d024d841893ebbf67afbf2",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }

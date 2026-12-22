@@ -70,6 +70,24 @@
       "parentUuid": "6c5564f8_cf1762ac",
       "revId": "33489b7a509b293b99d024d841893ebbf67afbf2",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c3632373_93250e47",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 38138
+      },
+      "writtenOn": "2026-12-22T14:38:19Z",
+      "side": 1,
+      "message": "Treating this as resolved. If you have any questions or not agree with resolved status, please reopen",
+      "parentUuid": "e71f0521_bcb6b6d3",
+      "revId": "33489b7a509b293b99d024d841893ebbf67afbf2",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }

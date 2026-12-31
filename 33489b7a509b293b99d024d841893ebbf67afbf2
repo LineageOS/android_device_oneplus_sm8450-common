@@ -88,6 +88,23 @@
       "parentUuid": "e71f0521_bcb6b6d3",
       "revId": "33489b7a509b293b99d024d841893ebbf67afbf2",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "87b01264_3492315d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 38138
+      },
+      "writtenOn": "2026-12-31T21:51:14Z",
+      "side": 1,
+      "message": "Working in full now. When testing before it didn\u0027t work on both my machines, but actually it is a problem on microsoft\u0027s side (win10), on any win11 machine I tried all fine, as well as on Arch Linux dualboot on the same machine",
+      "revId": "33489b7a509b293b99d024d841893ebbf67afbf2",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
